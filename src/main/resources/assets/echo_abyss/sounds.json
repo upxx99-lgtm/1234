@@ -1,0 +1,422 @@
+{
+  "echo_fork": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_fork",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_bell": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_bell",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_wave": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_wave",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_portal": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_portal",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_warden_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_warden_ambient",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_warden_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_warden_hurt",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_warden_roar": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_warden_roar",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_warden_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_warden_death",
+        "volume": 1.0
+      }
+    ]
+  },
+  "bell_warden_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:bell_warden_ambient",
+        "volume": 1.0
+      }
+    ]
+  },
+  "bell_warden_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:bell_warden_hurt",
+        "volume": 1.0
+      }
+    ]
+  },
+  "bell_warden_roar": {
+    "sounds": [
+      {
+        "name": "echo_abyss:bell_warden_roar",
+        "volume": 1.0
+      }
+    ]
+  },
+  "bell_warden_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:bell_warden_death",
+        "volume": 1.0
+      }
+    ]
+  },
+  "echo_ore_break": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_ore_break",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_ore_step": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_ore_step",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_ore_place": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_ore_place",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_ore_hit": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_ore_hit",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_ore_fall": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_ore_fall",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_block_break": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_block_break",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_block_step": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_block_step",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_block_place": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_block_place",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_block_hit": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_block_hit",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_block_fall": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_block_fall",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_firefly_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_firefly_ambient",
+        "volume": 0.3,
+        "pitch": 1.5
+      }
+    ]
+  },
+  "echo_firefly_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_firefly_death",
+        "volume": 0.5,
+        "pitch": 1.5
+      }
+    ]
+  },
+  "echo_glider_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_glider_ambient",
+        "volume": 0.6,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_glider_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_glider_hurt",
+        "volume": 0.8,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_glider_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_glider_death",
+        "volume": 0.8,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_glider_flap": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_glider_flap",
+        "volume": 0.5,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_guardian_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_guardian_ambient",
+        "volume": 0.8,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "echo_guardian_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_guardian_hurt",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_guardian_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_guardian_death",
+        "volume": 1.0,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "echo_guardian_angry": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_guardian_angry",
+        "volume": 1.0,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "echo_watcher_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_watcher_ambient",
+        "volume": 0.7,
+        "pitch": 1.1
+      }
+    ]
+  },
+  "echo_watcher_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_watcher_hurt",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_watcher_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_watcher_death",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_watcher_stare": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_watcher_stare",
+        "volume": 0.8,
+        "pitch": 1.2
+      }
+    ]
+  },
+  "echo_stalker_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_stalker_ambient",
+        "volume": 0.8,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "echo_stalker_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_stalker_hurt",
+        "volume": 1.0,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "echo_stalker_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_stalker_death",
+        "volume": 1.0,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "echo_stalker_attack": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_stalker_attack",
+        "volume": 1.0,
+        "pitch": 0.7
+      }
+    ]
+  },
+  "echo_shade_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_shade_ambient",
+        "volume": 0.6,
+        "pitch": 1.2
+      }
+    ]
+  },
+  "echo_shade_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_shade_hurt",
+        "volume": 0.9,
+        "pitch": 1.1
+      }
+    ]
+  },
+  "echo_shade_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_shade_death",
+        "volume": 0.9,
+        "pitch": 1.2
+      }
+    ]
+  },
+  "echo_shade_teleport": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_shade_teleport",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_screamer_ambient": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_screamer_ambient",
+        "volume": 0.7,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_screamer_hurt": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_screamer_hurt",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "echo_screamer_death": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_screamer_death",
+        "volume": 1.0,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "echo_screamer_scream": {
+    "sounds": [
+      {
+        "name": "echo_abyss:echo_screamer_scream",
+        "volume": 1.5,
+        "pitch": 0.8
+      }
+    ]
+  }
+}

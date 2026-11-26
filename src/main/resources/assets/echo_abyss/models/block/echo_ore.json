@@ -1,0 +1,105 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "echo_abyss:block/echo_ore",
+    "ore": "echo_abyss:block/echo_ore"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": { "uv": [0, 0, 16, 16], "texture": "#ore", "cullface": "down" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#ore", "cullface": "up" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#ore", "cullface": "north" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#ore", "cullface": "south" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#ore", "cullface": "west" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#ore", "cullface": "east" }
+      }
+    },
+    {
+      "from": [3, 3, 3],
+      "to": [13, 13, 13],
+      "faces": {
+        "down": { "uv": [0, 0, 10, 10], "texture": "#ore", "cullface": "down" },
+        "up": { "uv": [0, 0, 10, 10], "texture": "#ore", "cullface": "up" },
+        "north": { "uv": [0, 0, 10, 10], "texture": "#ore", "cullface": "north" },
+        "south": { "uv": [0, 0, 10, 10], "texture": "#ore", "cullface": "south" },
+        "west": { "uv": [0, 0, 10, 10], "texture": "#ore", "cullface": "west" },
+        "east": { "uv": [0, 0, 10, 10], "texture": "#ore", "cullface": "east" }
+      }
+    },
+    {
+      "from": [1, 1, 0],
+      "to": [15, 15, 4],
+      "faces": {
+        "north": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "south": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "west": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "east": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "up": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "down": { "uv": [0, 0, 14, 14], "texture": "#ore" }
+      }
+    },
+    {
+      "from": [1, 1, 12],
+      "to": [15, 15, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "south": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "west": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "east": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "up": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "down": { "uv": [0, 0, 14, 14], "texture": "#ore" }
+      }
+    },
+    {
+      "from": [1, 0, 1],
+      "to": [15, 4, 15],
+      "faces": {
+        "down": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "up": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "north": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "south": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "west": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "east": { "uv": [0, 0, 4, 14], "texture": "#ore" }
+      }
+    },
+    {
+      "from": [1, 12, 1],
+      "to": [15, 16, 15],
+      "faces": {
+        "down": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "up": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "north": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "south": { "uv": [0, 0, 14, 4], "texture": "#ore" },
+        "west": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "east": { "uv": [0, 0, 4, 14], "texture": "#ore" }
+      }
+    },
+    {
+      "from": [0, 1, 1],
+      "to": [4, 15, 15],
+      "faces": {
+        "west": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "east": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "north": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "south": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "up": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "down": { "uv": [0, 0, 4, 14], "texture": "#ore" }
+      }
+    },
+    {
+      "from": [12, 1, 1],
+      "to": [16, 15, 15],
+      "faces": {
+        "west": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "east": { "uv": [0, 0, 14, 14], "texture": "#ore" },
+        "north": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "south": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "up": { "uv": [0, 0, 4, 14], "texture": "#ore" },
+        "down": { "uv": [0, 0, 4, 14], "texture": "#ore" }
+      }
+    }
+  ]
+}
