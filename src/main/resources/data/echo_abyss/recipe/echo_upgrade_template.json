@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "C": "echo_abyss:bell_crystal",
+    "B": "echo_abyss:echo_block"
+  },
+  "pattern": [
+    "NCN",
+    "NBN",
+    "NNN"
+  ],
+  "result": {
+    "id": "echo_abyss:echo_upgrade_template"
+  }
+}

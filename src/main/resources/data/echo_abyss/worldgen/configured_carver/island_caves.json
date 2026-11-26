@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:cave",
+  "config": {
+    "probability": 0.03,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 20
+      },
+      "max_inclusive": {
+        "absolute": 240
+      }
+    },
+    "y_scale": 1.0,
+    "lava_level": -64,
+    "aquifers": false,
+    "global_sponge": false,
+    "replacements": [
+      {
+        "target": "echo_abyss:echo_stone",
+        "replace_with": "minecraft:air"
+      },
+      {
+        "target": "echo_abyss:deep_echo_stone",
+        "replace_with": "minecraft:air"
+      }
+    ]
+  }
+}

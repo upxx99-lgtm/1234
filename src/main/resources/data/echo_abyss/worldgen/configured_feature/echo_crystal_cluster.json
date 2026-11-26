@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:pointed_dripstone_cluster",
+  "config": {
+    "block": {
+      "Name": "echo_abyss:echo_block"
+    },
+    "pointed_block": {
+      "Name": "echo_abyss:pointed_echo_crystal"
+    },
+    "floor_to_ceiling_search_range": 30,
+    "max_stalagmite_height": 15,
+    "max_stalactite_height": 15,
+    "height_deviation": 4,
+    "radius": {
+      "type": "minecraft:uniform",
+      "max_exclusive": 4.0,
+      "min_inclusive": 1.0
+    },
+    "stalactite_chance": 0.3,
+    "stalagmite_chance": 0.2,
+    "tip_chance": 0.1
+  }
+}

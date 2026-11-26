@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:geode",
+  "config": {
+    "blocks": {
+      "filling": {
+        "Name": "echo_abyss:echo_block"
+      },
+      "inner": {
+        "Name": "echo_abyss:echo_block"
+      },
+      "middle": {
+        "Name": "echo_abyss:echo_stone"
+      },
+      "outer": {
+        "Name": "echo_abyss:deep_echo_stone"
+      },
+      "inner_placements": [
+        {
+          "block": {
+            "Name": "echo_abyss:echo_block"
+          },
+          "placement_chance": 0.9
+        }
+      ],
+      "alternate_inner_blocks": {
+        "Name": "echo_abyss:echo_block"
+      },
+      "alternate_inner_placements": [
+        {
+          "block": {
+            "Name": "echo_abyss:echo_block"
+          },
+          "placement_chance": 0.1
+        }
+      ]
+    },
+    "crack_chance": 0.9,
+    "use_potential_placements_chance": 0.35,
+    "invalid_blocks_threshold": 20,
+    "outer_wall_distance": {
+      "type": "minecraft:uniform",
+      "max_exclusive": 5.0,
+      "min_inclusive": 3.0
+    },
+    "distribution_points": {
+      "type": "minecraft:uniform",
+      "max_exclusive": 5.0,
+      "min_inclusive": 3.0
+    },
+    "min_gen_offset": -16,
+    "max_gen_offset": 16,
+    "noise_multiplier": 0.05,
+    "valid_biomes": "#echo_abyss:has_echo_geode"
+  }
+}

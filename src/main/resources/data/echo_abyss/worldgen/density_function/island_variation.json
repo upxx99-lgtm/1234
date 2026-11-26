@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": 0.3,
+    "argument2": "minecraft:end/base_3d_noise_3"
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": 0.15,
+    "argument2": "minecraft:end/base_3d_noise_4"
+  }
+}

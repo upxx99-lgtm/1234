@@ -1,0 +1,201 @@
+{
+  "attributes": {
+    "minecraft:audio/background_music": {
+      "default": {
+        "max_delay": 24000,
+        "min_delay": 12000,
+        "sound": "minecraft:music.end"
+      }
+    },
+    "minecraft:visual/sky_color": "#6a8ecf"
+  },
+  "carvers": {
+    "air": [
+      "echo_abyss:island_caves",
+      "echo_abyss:island_canyons"
+    ]
+  },
+  "downfall": 0.0,
+  "effects": {
+    "ambient_particle": {
+      "options": {
+        "type": "echo_abyss:echo_wisp"
+      },
+      "probability": 0.008
+    },
+    "fog_color": "#8a9ecf",
+    "mood_sound": {
+      "block_search_extent": 16,
+      "offset": 4.0,
+      "sound": "minecraft:ambient.end",
+      "tick_delay": 8000
+    },
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": false,
+      "sound": "minecraft:music.end"
+    },
+    "sky_color": "#6a8ecf",
+    "water_color": "#4a9ad8",
+    "water_fog_color": "#3a8bd8"
+  },
+  "features": [
+    [],
+    [
+      "minecraft:lake_lava_underground"
+    ],
+    [
+      "minecraft:amethyst_geode",
+      "echo_abyss:large_echo_crystal",
+      "echo_abyss:echo_geode"
+    ],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep"
+    ],
+    [],
+    [],
+    [
+      "echo_abyss:echo_ore"
+    ],
+    [
+      "minecraft:dripstone_cluster",
+      "minecraft:pointed_dripstone",
+      "echo_abyss:echo_crystal_cluster",
+      "echo_abyss:pointed_echo_crystal"
+    ],
+    [
+      "minecraft:spring_water",
+      "minecraft:spring_lava",
+      "echo_abyss:glowing_echo_flower",
+      "echo_abyss:echo_mushroom",
+      "echo_abyss:echo_glow_lichen",
+      "echo_abyss:small_echo_island_plants",
+      "echo_abyss:echo_tree"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {
+    "echo_abyss:echo_firefly": {
+      "energy_budget": 0.1,
+      "charge": 0.01
+    },
+    "echo_abyss:echo_glider": {
+      "energy_budget": 0.2,
+      "charge": 0.05
+    },
+    "echo_abyss:echo_guardian": {
+      "energy_budget": 0.3,
+      "charge": 0.1
+    },
+    "echo_abyss:echo_watcher": {
+      "energy_budget": 0.2,
+      "charge": 0.08
+    },
+    "echo_abyss:echo_stalker": {
+      "energy_budget": 0.5,
+      "charge": 0.2
+    },
+    "echo_abyss:echo_shade": {
+      "energy_budget": 0.4,
+      "charge": 0.15
+    },
+    "echo_abyss:echo_screamer": {
+      "energy_budget": 0.3,
+      "charge": 0.12
+    },
+    "echo_abyss:echo_drifter": {
+      "energy_budget": 0.2,
+      "charge": 0.08
+    },
+    "echo_abyss:echo_phasewalker": {
+      "energy_budget": 0.3,
+      "charge": 0.1
+    }
+  },
+  "spawners": {
+    "ambient": [
+      {
+        "type": "echo_abyss:echo_firefly",
+        "maxCount": 6,
+        "minCount": 3,
+        "weight": 20
+      },
+      {
+        "type": "echo_abyss:echo_glider",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 15
+      }
+    ],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "echo_abyss:echo_guardian",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      },
+      {
+        "type": "echo_abyss:echo_watcher",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "echo_abyss:echo_drifter",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 12
+      },
+      {
+        "type": "echo_abyss:echo_phasewalker",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "echo_abyss:echo_stalker",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 12
+      },
+      {
+        "type": "echo_abyss:echo_shade",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "echo_abyss:echo_screamer",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 15
+      }
+    ],
+    "underground_water_creature": [
+      {
+        "type": "minecraft:glow_squid",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 8
+      }
+    ],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.8
+}

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "echo_abyss:echo_city",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 123456789,
+    "spacing": 500,
+    "separation": 200,
+    "spread_type": "linear"
+  }
+}

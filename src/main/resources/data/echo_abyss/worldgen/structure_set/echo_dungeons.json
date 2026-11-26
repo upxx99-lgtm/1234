@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "echo_abyss:echo_dungeon",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 987654321,
+    "spacing": 300,
+    "separation": 150,
+    "spread_type": "linear"
+  }
+}

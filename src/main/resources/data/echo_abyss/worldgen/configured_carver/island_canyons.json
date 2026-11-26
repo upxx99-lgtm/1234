@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:canyon",
+  "config": {
+    "probability": 0.015,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 30
+      },
+      "max_inclusive": {
+        "absolute": 220
+      }
+    },
+    "y_scale": 0.5,
+    "lava_level": -64,
+    "aquifers": false,
+    "vertical_rotation": "quarter",
+    "shape": {
+      "horizontal_radius": {
+        "type": "minecraft:uniform",
+        "max_exclusive": 8.0,
+        "min_inclusive": 3.0
+      },
+      "vertical_radius": {
+        "type": "minecraft:uniform",
+        "max_exclusive": 16.0,
+        "min_inclusive": 4.0
+      },
+      "width": {
+        "type": "minecraft:uniform",
+        "max_exclusive": 6.0,
+        "min_inclusive": 2.0
+      },
+      "branching": {
+        "type": "minecraft:uniform",
+        "max_exclusive": 0.3,
+        "min_inclusive": 0.05
+      }
+    },
+    "replacements": [
+      {
+        "target": "echo_abyss:echo_stone",
+        "replace_with": "minecraft:air"
+      },
+      {
+        "target": "echo_abyss:deep_echo_stone",
+        "replace_with": "minecraft:air"
+      }
+    ]
+  }
+}
